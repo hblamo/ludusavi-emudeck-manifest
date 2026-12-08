@@ -116,6 +116,16 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/PCSX2-Qt/memcards":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/PCSX2-Qt/sstates":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "PPSSPP":
   files:
     "<home>/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/SAVEDATA":

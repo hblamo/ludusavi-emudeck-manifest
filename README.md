@@ -18,4 +18,4 @@ If you've installed Emudeck on a seperate drive (or SD card), you'll want to mak
 
 ## Known issues:
 
-Windows is not setup to work. If anyone is interested in this, just setup a PR and we can figure it out together.
+Windows is only set up for PCSX2 so far. EmuDeck on Windows installs PCSX2 to `%APPDATA%\EmuDeck\Emulators\PCSX2-Qt`, where `memcards` and `sstates` are junctions into `Emulation\saves\pcsx2`. Ludusavi follows them, so no extra root is needed. Other emulators on Windows still need entries; PRs welcome.

@@ -16,6 +16,10 @@ Link to add: https://raw.githubusercontent.com/hblamo/ludusavi-emudeck-manifest/
 If you've installed Emudeck on a seperate drive (or SD card), you'll want to make sure that drive is configured as a "home folder" in Ludusavi. I just duplicated my SD card location. So I had 2, one configured as a steam drive and one configured as a home folder.
 
 
-## Known issues:
+## Windows
 
-Windows is only set up for PCSX2 so far. EmuDeck on Windows installs PCSX2 to `%APPDATA%\EmuDeck\Emulators\PCSX2-Qt`, where `memcards` and `sstates` are junctions into `Emulation\saves\pcsx2`. Ludusavi follows them, so no extra root is needed. Other emulators on Windows still need entries; PRs welcome.
+On Windows, EmuDeck installs emulators to `%APPDATA%\EmuDeck\Emulators` and links their save folders into `Emulation\saves`. Most entries use those links, so they work whichever drive the Emulation folder is on.
+
+MAME, melonDS, mGBA, RPCS3, ScummVM, Vita3K and Xemu keep their saves only inside the Emulation folder. For those, add the folder that contains `Emulation` (for example `D:\`) as a "Home folder" root, as in step 2.
+
+Ryujinx is only found in EmuDeck's portable setup (`Ryujinx\portable`). If yours uses `%APPDATA%\Ryujinx`, Ludusavi's main manifest already covers it.

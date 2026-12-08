@@ -11,6 +11,16 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/azahar/user/sdmc":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/azahar/user/states":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "Cemu":
   files:
     "<home>/Emulation/roms/wiiu/mlc01/usr/save":
@@ -18,6 +28,11 @@
         - save
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/cemu/mlc01/usr/save":
+      tags:
+        - save
+      when:
+        - os: windows
 "Citra":
   files:
     "<home>/.var/app/org.citra_emu.citra/data/citra-emu/sdmc":
@@ -37,6 +52,11 @@
         - save
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/citron/user/nand/user/save":
+      tags:
+        - save
+      when:
+        - os: windows
 "Dolphin":
   files:
     "<home>/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu":
@@ -49,6 +69,21 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/Dolphin-x64/User/GC":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/Dolphin-x64/User/Wii":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/Dolphin-x64/User/StateSaves":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "DuckStation":
   files:
     "<home>/Emulation/saves/duckstation/saves":
@@ -61,6 +96,16 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/duckstation/memcards":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/duckstation/savestates":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "Eden":
   files:
     "<home>/Emulation/storage/eden/nand/user/save/":
@@ -68,6 +113,11 @@
         - save
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/eden-windows-msvc/user/nand/user/save":
+      tags:
+        - save
+      when:
+        - os: windows
 "MAME":
   files:
     "<home>/Emulation/saves/MAME/saves":
@@ -75,6 +125,7 @@
         - save
       when:
         - os: linux
+        - os: windows
     "<home>/Emulation/saves/MAME/states":
       tags:
         - save-states
@@ -87,11 +138,13 @@
         - save
       when:
         - os: linux
+        - os: windows
     "<home>/Emulation/saves/melonds/states":
       tags:
         - save-states
       when:
         - os: linux
+        - os: windows
 "mGBA":
   files:
     "<home>/Emulation/saves/mgba/saves":
@@ -99,11 +152,13 @@
         - save
       when:
         - os: linux
+        - os: windows
     "<home>/Emulation/saves/mgba/states":
       tags:
         - save-states
       when:
         - os: linux
+        - os: windows
 "PCSX2":
   files:
     "<home>/Emulation/saves/pcsx2/saves":
@@ -138,6 +193,16 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/PPSSPP/memstick/PSP/SAVEDATA":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/PPSSPP/memstick/PSP/PPSSPP_STATE":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "PrimeHack":
   files:
     "<home>/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Wii":
@@ -150,6 +215,21 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/primehack/User/GC":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/primehack/User/Wii":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/primehack/User/StateSaves":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "RetroArch":
   files:
     "<home>/.var/app/org.libretro.RetroArch/config/retroarch/saves":
@@ -162,6 +242,16 @@
         - save-states
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/RetroArch/saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/RetroArch/states":
+      tags:
+        - save-states
+      when:
+        - os: windows
 "Rosalie's Mupen GUI":
   files:
     "<home>/Emulation/saves/RMG/saves":
@@ -181,6 +271,7 @@
         - save
       when:
         - os: linux
+        - os: windows
 "Ryujinx":
   files:
     "<home>/.config/Ryujinx/bis/user/save":
@@ -193,6 +284,16 @@
         - save-meta
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/Ryujinx/portable/bis/user/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/EmuDeck/Emulators/Ryujinx/portable/bis/user/saveMeta":
+      tags:
+        - save-meta
+      when:
+        - os: windows
 "ScummVM":
   files:
     "<home>/Emulation/saves/scummvm/saves":
@@ -200,6 +301,11 @@
         - save
       when:
         - os: linux
+    "<home>/Emulation/saves/scummvm":
+      tags:
+        - save
+      when:
+        - os: windows
 "Vita3K":
   files:
     "<home>/Emulation/storage/Vita3K/ux0/user/00/savedata":
@@ -207,6 +313,7 @@
         - save
       when:
         - os: linux
+        - os: windows
 "Xemu":
   files:
     "<home>/Emulation/storage/xemu":
@@ -214,6 +321,7 @@
         - save
       when:
         - os: linux
+        - os: windows
 "Xenia":
   files:
     "<home>/Emulation/roms/xbox360/content":
@@ -221,6 +329,11 @@
         - save
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/xenia/content":
+      tags:
+        - save
+      when:
+        - os: windows
 "Yuzu":
   files:
     "<home>/Emulation/storage/yuzu/nand/user/save/":
@@ -228,3 +341,8 @@
         - save
       when:
         - os: linux
+    "<winAppData>/EmuDeck/Emulators/yuzu/yuzu-windows-msvc/user/nand/user/save":
+      tags:
+        - save
+      when:
+        - os: windows
